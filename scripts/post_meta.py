@@ -143,8 +143,9 @@ def rupload(url, token, path):
 
 
 def wait_until(check, what, timeout=600):
-    start = time.time()
-    while time.time() - start < timeout:
+    # monotonic, not time.time: a laptop that sleeps mid-poll must not wake up "timed out"
+    start = time.monotonic()
+    while time.monotonic() - start < timeout:
         try:
             status = check()
         except (requests.Timeout, requests.ConnectionError):
@@ -209,9 +210,14 @@ def facebook_cover(g, tok, video_id, path):
     """Set the reel's cover. The reel is already public, so a failure only warns."""
     err = ""
     for _ in range(12):  # the video may still be processing right after publishing
-        with open(path, "rb") as f:
-            r = requests.post(f"{g}/{video_id}/thumbnails", data={"is_preferred": "true", "access_token": tok},
-                              files={"source": ("cover.jpg", f, "image/jpeg")}, timeout=120)
+        try:
+            with open(path, "rb") as f:
+                r = requests.post(f"{g}/{video_id}/thumbnails", data={"is_preferred": "true", "access_token": tok},
+                                  files={"source": ("cover.jpg", f, "image/jpeg")}, timeout=120)
+        except requests.RequestException as e:
+            err = str(e)[:300]
+            time.sleep(10)
+            continue
         if r.ok:
             print("Facebook cover set")
             return
