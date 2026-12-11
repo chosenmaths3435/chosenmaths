@@ -2,27 +2,99 @@
   item: long
   id: IhrTkYBB-tQ
   url: https://youtu.be/IhrTkYBB-tQ
-  state: scheduled
+  state: public
   at: '2026-11-14T19:35:50+00:00'
   publish_at: '2026-12-03T20:00:00Z'
 - platform: youtube
   item: short1
   id: t2I6WgNx6Zo
   url: https://youtu.be/t2I6WgNx6Zo
-  state: scheduled
+  state: public
   at: '2026-11-14T19:35:53+00:00'
   publish_at: '2026-12-03T20:15:00Z'
 - platform: youtube
   item: short2
   id: pdEPeNgAPI8
   url: https://youtu.be/pdEPeNgAPI8
-  state: scheduled
+  state: public
   at: '2026-11-14T19:35:57+00:00'
   publish_at: '2026-12-04T20:00:00Z'
 - platform: youtube
   item: short3
   id: dZc1UpvuQkw
   url: https://youtu.be/dZc1UpvuQkw
-  state: scheduled
+  state: public
   at: '2026-11-14T19:36:00+00:00'
   publish_at: '2026-12-05T20:00:00Z'
+- platform: instagram
+  item: short1
+  state: public
+  id: '18082447439434549'
+  url: https://www.instagram.com/reel/DgiOv2mhLzS/
+  at: '2026-12-04T17:23:11+00:00'
+- platform: facebook
+  item: short1
+  state: public
+  id: '1863459721354976'
+  url: https://www.facebook.com/reel/1863459721354976
+  at: '2026-12-04T17:23:23+00:00'
+- platform: threads
+  item: short1
+  state: public
+  id: '18020198354752972'
+  url: https://www.threads.com/@chosenmaths3435/post/DgiO4FpOHDD
+  at: '2026-12-04T17:23:58+00:00'
+- platform: bluesky
+  item: short1
+  state: public
+  id: at://did:plc:75h7ojf26fqi2sfttdckdbtp/app.bsky.feed.post/3n3ucm7ndpu2v
+  url: https://bsky.app/profile/chosenmaths3435.bsky.social/post/3n3ucm7ndpu2v
+  at: '2026-12-04T17:24:02+00:00'
+- platform: instagram
+  item: short2
+  state: public
+  id: '18147749215522550'
+  url: https://www.instagram.com/reel/DgzJHxbpZF_/
+  at: '2026-12-11T07:00:53+00:00'
+- platform: facebook
+  item: short2
+  state: public
+  id: '1216973547419547'
+  url: https://www.facebook.com/reel/1216973547419547
+  at: '2026-12-11T07:01:02+00:00'
+- platform: threads
+  item: short2
+  state: public
+  id: '18130164481908362'
+  url: https://www.threads.com/@chosenmaths3435/post/DgzJOCnpV_7
+  at: '2026-12-11T07:01:38+00:00'
+- platform: bluesky
+  item: short2
+  state: public
+  id: at://did:plc:75h7ojf26fqi2sfttdckdbtp/app.bsky.feed.post/3n4et3unbua23
+  url: https://bsky.app/profile/chosenmaths3435.bsky.social/post/3n4et3unbua23
+  at: '2026-12-11T07:01:42+00:00'
+- platform: instagram
+  item: short3
+  state: public
+  id: '17949677343086353'
+  url: https://www.instagram.com/reel/DgzJT9CNkLy/
+  at: '2026-12-11T07:02:46+00:00'
+- platform: facebook
+  item: short3
+  state: public
+  id: '1941423043832550'
+  url: https://www.facebook.com/reel/1941423043832550
+  at: '2026-12-11T07:02:54+00:00'
+- platform: threads
+  item: short3
+  state: public
+  id: '17916351903597394'
+  url: https://www.threads.com/@chosenmaths3435/post/DgzJbg6vW-b
+  at: '2026-12-11T07:03:28+00:00'
+- platform: bluesky
+  item: short3
+  state: public
+  id: at://did:plc:75h7ojf26fqi2sfttdckdbtp/app.bsky.feed.post/3n4et76ed2j26
+  url: https://bsky.app/profile/chosenmaths3435.bsky.social/post/3n4et76ed2j26
+  at: '2026-12-11T07:03:33+00:00'
